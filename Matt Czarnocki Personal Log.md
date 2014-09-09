@@ -1,2 +1,2 @@
-**Sept. 9, 2014**
+## Sept. 9, 2014
 Met on Sept. 7 to introduce ourselves, evaluate goals and requirements of project, and establish routine meeting time/place. Some roles were decided upon (captain - Czarnocki, customer representative - Brookins, etc.) but others will be assigned as the project progresses. I plan to look in to literature for app development within the next week.
