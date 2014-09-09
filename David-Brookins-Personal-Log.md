@@ -1,0 +1,2 @@
+### September 7, 2014: 
+Met with group for the first time. Went through requirements for Milestone #1. Roles assigned to group. Set up schedule for meeting. Brainstormed a general concept for the ADA app. Registered for github. Also, as customer liaison, reached out to client via e-mail. Still awaiting response. 
