@@ -6,3 +6,4 @@
 - Disclaimer that information stored in app is directly from standards
 - Make sure we have rights to directly quote and use images
 - Any specific requests for inclusion or design from Ms. Tissot
+- Meant for AbleSC or all of ADA?
