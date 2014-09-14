@@ -1,2 +1,5 @@
 ## Sept. 9, 2014
 Met on Sept. 7 to introduce ourselves, evaluate goals and requirements of project, and establish routine meeting time/place. Some roles were decided upon (captain - Czarnocki, customer representative - Brookins, etc.) but others will be assigned as the project progresses. I plan to look in to literature for app development within the next week.
+
+## Sept. 14, 2014
+Today we all discussed what questions and information we would like to present to our client, Ms. Tissot, at our first group-client meeting this coming Wednesday. Also, we all looked over the document that Ms. Tissot provided to us on ADA standards to get a feel for the information it contains. I added a Readme to the home page of our project that includes a short project description to "welcome" us to the Github repo, and a Wiki page with the same project description in it as well.
