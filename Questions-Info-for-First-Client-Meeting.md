@@ -1,0 +1,8 @@
+- Server access or locally stored?
+- Summarized or specific?
+- How do you want it to look (color, design, organization)
+- Can only develop for Android
+- How often are ADA Standards updated?
+- Disclaimer that information stored in app is directly from standards
+- Make sure we have rights to directly quote and use images
+- Any specific requests for inclusion or design from Ms. Tissot
