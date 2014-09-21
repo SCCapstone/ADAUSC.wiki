@@ -10,4 +10,4 @@
 ![Mauney Designs ADA App](http://i.imgur.com/OPwKKeU.jpg)
 
 ### Sean Doherty:
-![](http://tinypic.com/usermedia.php?uo=adkBqYNLlttNc5Nf32kMyoh4l5k2TGxc#.VB4FCvldXT8)
+![](http://i62.tinypic.com/2u8bi92.jpg)
