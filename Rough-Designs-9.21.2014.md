@@ -8,3 +8,6 @@
 ### John Mauney:
 
 ![Mauney Designs ADA App](http://i.imgur.com/OPwKKeU.jpg)
+
+### Sean Doherty:
+![](C:\Users\dohertsm\Downloads\IMG_20140921_172435_926.jpg)
