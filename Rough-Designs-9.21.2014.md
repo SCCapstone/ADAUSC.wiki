@@ -13,4 +13,4 @@
 ![](http://i62.tinypic.com/2u8bi92.jpg)
 
 ### Matt Czarnocki:
-![](https://www.flickr.com/photos/mixtapepl/15313484181)
+<a href="https://www.flickr.com/photos/mixtapepl/15313484181" title="Scan_20140921 by Matt Czarnocki, on Flickr"><img src="https://farm4.staticflickr.com/3859/15313484181_3c7bf56f71_c.jpg" width="800" height="600" alt="Scan_20140921"></a>
