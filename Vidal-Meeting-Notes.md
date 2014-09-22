@@ -1,7 +1,7 @@
 ### Sep 22
 
 Team has met with client. App will allow users to find ADA guidelines easily:
-1. via topi menu
+1. via topic menu
 2. via search (keyword, regulation number)
 
 Android app, optimized for phones.
