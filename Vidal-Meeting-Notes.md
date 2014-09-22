@@ -1,0 +1,15 @@
+### Sep 22
+
+Team has met with client. App will allow users to find ADA guidelines easily:
+1. via topi menu
+2. via search (keyword, regulation number)
+
+Android app, optimized for phones.
+
+Rough designs are OK. They do not show how search will work, or how specific guidelines are shown.
+
+TODO for next meeting:
+
+1. Detailed Design milestone: draw it and show it to client to get some feedback.
+2. Learn Android: everyone should be able to compile and deploy their own "hello world" app.
+3. Read the git book.
