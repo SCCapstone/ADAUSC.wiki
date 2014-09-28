@@ -14,7 +14,7 @@ From the browse page, or if the selection has been favorited by the user, from t
 
 <a href="https://www.flickr.com/photos/mixtapepl/15198161557" title="CALCULATOR by Matt Czarnocki, on Flickr"><img src="https://farm3.staticflickr.com/2943/15198161557_67fe5f2355_o.png" width="620" height="605" alt="CALCULATOR"></a>
 
-CALCULATOR
+From the browse page, clicking on the button for the calculator takes you to the page on the left. From there, you are given multiple options for which measurements you're interested in verifying or which calculation you need to make. Once an option is selected, you click the button to submit and are taken to the page on the right. In this example, the measurements for doorways is selected in the left screen so the calculator for doorway dimensions is pulled up on the right screen. In that screen, the measurements are inputted and calculated to determine if the door dimensions fit the ADA standard. 
 
 <a href="https://www.flickr.com/photos/mixtapepl/15384640165" title="FAVORITES by Matt Czarnocki, on Flickr"><img src="https://farm3.staticflickr.com/2942/15384640165_932542a7eb_o.png" width="349" height="682" alt="FAVORITES"></a>
 
