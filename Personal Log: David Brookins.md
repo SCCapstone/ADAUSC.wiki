@@ -7,3 +7,6 @@ During the week arranged meeting with client - set for 6:30pm on Wednesday, Sept
 ### September 21, 2014:
 Met with the client on Wednesday for approximately 1 hour. Discussed the app, shared various ideas, using her input we also narrowed down a few key elements of the app. Met with my group today and each of us roughly sketched one design (2 pages per). Each will be sent to the client to get her opinion and which she prefers as well as what changes she'd make. Meeting with Vidal planned for tomorrow at noon. 
 ***
+### September 28, 2014:
+Sent client the rough designs we worked on last Sunday for feedback and received some. Met with the group and everyone worked on the detailed designs. Specifically, everyone worked on the homepage together and then each of us worked on other pages. My pages were the ones for the calculator. Continued working through tutorials and other materials about android programming. 
+***
