@@ -14,4 +14,6 @@ RISE
 
 CALCULATOR
 
+<a href="https://www.flickr.com/photos/mixtapepl/15384640165" title="FAVORITES by Matt Czarnocki, on Flickr"><img src="https://farm3.staticflickr.com/2942/15384640165_932542a7eb_o.png" width="349" height="682" alt="FAVORITES"></a>
+
 FAVORITES
