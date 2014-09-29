@@ -6,6 +6,8 @@ HOME
 
 BROWSE
 
+The browse page will give the user a table of contents where they can access the ADA standards in a categorical fashion. After clicking a top-level hyperlink, the user will be directed to a sub-level containing sub-categories. The search bar will search the entirety of the ADA standards and will list specific standards by relevance.
+
 ![](http://i1379.photobucket.com/albums/ah127/dohertsm/Screenshot56_zpsfb864a1a.png)
 
 RISE
