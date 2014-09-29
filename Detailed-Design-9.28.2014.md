@@ -2,6 +2,9 @@
 
 HOME
 
+(Title of app to be determined as of 9.28.2014)
+The Home Screen of the app will present the user with an organized and easy-to-use welcome to the app. The buttons included on the home screen will allow the user to browse the ADA Standards by topic/chapter, view topics/entries that the user "favorited" in the past, enter a calculator with which the user can verify measurements from the real world by comparing them to required minimums, and view the full document. This screen also includes two links at the bottom, About and Contact, which refer the user to a screen with information regarding the app and the standards and to various methods of getting in touch with the developers or ADA, respectively.
+
 <a href="https://www.flickr.com/photos/mixtapepl/15197984910" title="BROWSE_SEARCH by Matt Czarnocki, on Flickr"><img src="https://farm4.staticflickr.com/3880/15197984910_8c89bd935b_o.png" width="674" height="602" alt="BROWSE_SEARCH"></a>
 
 BROWSE
@@ -21,3 +24,5 @@ From the browse page, clicking on the button for the calculator takes you to the
 <a href="https://www.flickr.com/photos/mixtapepl/15384640165" title="FAVORITES by Matt Czarnocki, on Flickr"><img src="https://farm3.staticflickr.com/2942/15384640165_932542a7eb_o.png" width="349" height="682" alt="FAVORITES"></a>
 
 FAVORITES
+
+This screen will simply display topics/chapters of the ADA Standards that the user has "favorited" or "bookmarked" for quick access via appropriately titled buttons. If there are no favorites to view, the screen will display a message that reads "There are no favorites to display". This screen will also include a button at the bottom to the first screen of topics in the document for quick access to the browser without having to return to the Home Screen.
