@@ -3,3 +3,6 @@ Met on Sept. 7 to introduce ourselves, evaluate goals and requirements of projec
 
 ## Sept. 14, 2014
 Today we all discussed what questions and information we would like to present to our client, Ms. Tissot, at our first group-client meeting this coming Wednesday. Also, we all looked over the document that Ms. Tissot provided to us on ADA standards to get a feel for the information it contains. I added a Readme to the home page of our project that includes a short project description to "welcome" us to the Github repo, and a Wiki page with the same project description in it as well.
+
+## Sept. 28, 2014
+Met with Dr. Vidal on Sept. 24 to go over current progress on application and research, education on how Github works, and feedback on rough designs for app. Read more of ADA Standards and tried to figure out how to organize it by chapter/topic in app for simple viewing.
