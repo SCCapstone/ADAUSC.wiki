@@ -10,3 +10,6 @@ Met with the client on Wednesday for approximately 1 hour. Discussed the app, sh
 ### September 28, 2014:
 Sent client the rough designs we worked on last Sunday for feedback and received some. Met with the group and everyone worked on the detailed designs. Specifically, everyone worked on the homepage together and then each of us worked on other pages. My pages were the ones for the calculator. Continued working through tutorials and other materials about android programming. 
 ***
+### October 5, 2014:
+Sent client the detailed designs we finished last Sunday for feedback, still waiting to hear back from her. Did some light reading on github functionality. Created and tweaked hello world app. Uploaded app to my phone and it runs smoothly. Set up github desktop program and synced to the hub, got the program Parker posted. 
+***
