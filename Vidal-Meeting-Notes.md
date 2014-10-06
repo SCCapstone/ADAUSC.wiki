@@ -1,3 +1,14 @@
+### Oct 6
+
+Worked on Android installing, and development. 
+
+Parker did not attend.
+
+TODO for next meeting:
+
+1. Functional reqs: document storage? sharing? printing?
+2. Work on Android programming, build "Hello World".
+
 ### Sep 22
 
 Team has met with client. App will allow users to find ADA guidelines easily:
