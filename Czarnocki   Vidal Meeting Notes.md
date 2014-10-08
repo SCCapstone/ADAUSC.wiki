@@ -1,6 +1,8 @@
 ## Oct. 5, 2014
 
 Feedback on detailed designs:
+* ~ all screens: no color in detailed designs, only in final product
+
 * Home - no "HOME" title at top; change text of "Full Document" button
 
 * Browse - no bullet-points; buttons for links to chapters instead of underlined links (follow style of Favorites Menu buttons)
