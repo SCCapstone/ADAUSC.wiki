@@ -13,3 +13,7 @@ Met with client on Wednesday 9/17 to discuss the goals of the app and any issues
 **September 28:**
 
 Combined elements of our rough design drafts to create detailed design drafts using moqups.com. Discussed our initial github commit.
+
+**October 5:**
+
+Reviewed basic github commands, tried to clone project and compile on our own devices. There were some issues with dependencies and compiling the project that we must sort out.
