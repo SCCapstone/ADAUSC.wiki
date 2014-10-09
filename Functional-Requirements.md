@@ -6,7 +6,7 @@ File sizes for this app will typically be described in terms of Kb since most of
 
 HOME:
 
-<a href="https://www.flickr.com/photos/mixtapepl/15301971028" title="HOME by Matt Czarnocki, on Flickr"><img src="https://farm3.staticflickr.com/2950/15301971028_0f74eb99db_o.png" width="523" height="995" alt="HOME"></a>
+<a href="https://www.flickr.com/photos/mixtapepl/15302046447" title="FAVORITES by Matt Czarnocki, on Flickr"><img src="https://farm4.staticflickr.com/3956/15302046447_8a1070795b.jpg" width="264" height="500" alt="FAVORITES"></a>
 
 The Home screen of this app will be the first screen the users sees when he/she opens the app. Each screen in the app, including Home, will include an Android action bar (features to be determined) for necessary general features. The Home screen, specifically, will include the ableSC logo displayed underneath the action bar, followed by four buttons that lead to the necessary areas of the app.
 
