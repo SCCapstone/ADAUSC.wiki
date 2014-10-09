@@ -6,7 +6,7 @@ File sizes for this app will typically be described in terms of Kb since most of
 
 HOME:
 
-<a href="https://www.flickr.com/photos/mixtapepl/15302046447" title="FAVORITES by Matt Czarnocki, on Flickr"><img src="https://farm4.staticflickr.com/3956/15302046447_8a1070795b.jpg" width="264" height="500" alt="FAVORITES"></a>
+
 
 The Home screen of this app will be the first screen the users sees when he/she opens the app. Each screen in the app, including Home, will include an Android action bar (features to be determined) for necessary general features. The Home screen, specifically, will include the ableSC logo displayed underneath the action bar, followed by four buttons that lead to the necessary areas of the app.
 
@@ -17,6 +17,8 @@ The Home screen of this app will be the first screen the users sees when he/she 
 * About and Contact will display screens with information about the app's version, development, etc. and various methods to get in touch with the developers, respectively.
 
 FAVORITES:
+
+<a href="https://www.flickr.com/photos/mixtapepl/15302046447" title="FAVORITES by Matt Czarnocki, on Flickr"><img src="https://farm4.staticflickr.com/3956/15302046447_8a1070795b.jpg" width="264" height="500" alt="FAVORITES"></a>
 
 Favorites includes an Android action bar (features to be determined) for necessary general features. This screen is meant for the display and access of "bookmarked" or "favorited" topics and standards chosen by the user. Each topic will have its own button containing a link to said topic and a title containing the standard number and name.
 * If the user has no favorites when he/she enters this screen, the screen will display a dialogue box with the message "You currently have no favorites to display." followed by a button that will send the user to the same place as the Browse button on the Home screen.
