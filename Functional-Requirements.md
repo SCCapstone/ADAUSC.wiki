@@ -25,7 +25,17 @@ Favorites includes an Android action bar (features to be determined) for necessa
 
 CALCULATOR:
 
-This screen includes an Android action bar (features to be determined) for necessary general features. 
+<a href="https://www.flickr.com/photos/128402605@N05/15498383965" title="FunctionalDesignCalculator by David Brookins, on Flickr"><img src="https://farm6.staticflickr.com/5598/15498383965_b821fd6d82_o.png" width="606" height="510" alt="FunctionalDesignCalculator"></a>
+
+The calculator is linked to directly from a button on the home page. The first screen the user will see when they click on the calculator button is the screen on the left. From there, they will click on one of the buttons corresponding to the dimensions they wish to check against the ADA Standards or the value they wish to calculate. Or, if they meant to press a different button, they can use the "Back" option in the action bar. Those buttons are:
+
+* Handicap Stalls Needed (The user enters the number of stalls intended in a bathroom and the calculator will determine how many of those need to be handicap accessible and display the dimensions of a handicap stall)
+* Handicap Parking Needed (The user enters the number of parking spots planned in a parking lot and the calculator will determine how many of those need to be handicap spots as well as linking to that section in the document)
+* Door Dimensions (The user enters the dimensions for a door [width/height in feet and inches] and the calculator checks whether those fit in the requirements set forth in the ADA standards)
+* Hallway Dimensions (Same as door dimensions)
+* Ramp Elevation (The user enters the elevation of a ramp and the app determines whether that is within the requirements set forth in the ADA standards)
+
+Each of the buttons links to a second screen (an example shown on the right) where the actual calculation/check takes place. In this example, the user sees the text at the top explaining what to enter and what is being checked. Below that are 4 text entry boxes, each marked for width (feet), width (inches), height (feet) and height (inches). Once these measurements are entered, the user clicks on "Check" and the values entered are compared against the values set by the ADA Standards. If so, "Yes, these are within the required values" will appear under the check button. If not, "No, these do not meet the standard" will appear under the check button along with a readout of what the required values are. If the user wishes to send that page to someone else via email or send that page to a printer to be printed, both options will be available in the action bar drop-down menu. 
 
 BROWSE:
 
