@@ -29,7 +29,7 @@ This screen includes an Android action bar (features to be determined) for neces
 
 BROWSE:
 
-![Browse Image 1](http://i.imgur.com/DOnILuJ.png) ![Browse Image 2](http://i.imgur.com/kIy0nBb.png)
+![Browse Image 1](http://i.imgur.com/DOnILuJ.png) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ![Browse Image 2](http://i.imgur.com/kIy0nBb.png)
 
 Browse includes an Android action bar (features to be determined) for necessary general features. This screen will list sections of the ADA standards hierarchically. 
 * When the user taps on a section, the subsections will be listed below it.
