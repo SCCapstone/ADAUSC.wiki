@@ -55,4 +55,4 @@ This is screen is an example of what an ADA Standard query will result in once t
 selections interface. This screen will be comprised of the title of the current section, diagrams (if applicable), the text of the particular standard, a print/email function through the action bar, and star indicating whether
 this section is saved to your favorites or not. This star can be toggled to change the state of the section from a favorite to a non-favorite selection and vice versa.
 
-![](http://i1379.photobucket.com/albums/ah127/dohertsm/Screenshot58_zps2ab68905.png)
+![](http://i1379.photobucket.com/albums/ah127/dohertsm/Screenshot59_zpsa23b1f07.png)
