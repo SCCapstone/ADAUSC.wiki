@@ -1,8 +1,11 @@
-Last edited: 10.09.2014
+Last edited: 10.12.2014
 
 GROUP: List all buttons/interface elements on your screen, what they do and how they do it if applicable (Calculator), what they access if applicable, etc.
 
 File sizes for this app will typically be described in terms of Kb since most of the data will be contained within text files for the references and small image files for diagrams.
+
+PERFORMANCE REQUIREMENTS: ~10MB of main memory available at runtime.
+3RD PARTY: GMail, Google Cloud Print
 
 HOME:
 
@@ -45,6 +48,11 @@ Browse includes an Android action bar (features to be determined) for necessary 
 * When the user taps on a section, the subsections will be listed below it.
 * When the user taps the search box, the keyboard will pop up and prompt the user to begin typing. After text is input and the user taps "search", relevant sections and subsections will be shown. Tapping a section or subsection will take the user to the relevant page(s). 
 
-CHAPTER 405.6 - RISE:
+CHAPTER 406.6 - DIAGONAL CURB RAMPS:
 
 This screen includes an Android action bar (features to be determined) for necessary general features. 
+This is screen is an example of what an ADA Standard query will result in once the user makes a selection. A user can reach this screen through their saved favorites or through going through the browse
+selections interface. This screen will be comprised of the title of the current section, diagrams (if applicable), the text of the particular standard, a print/email function through the action bar, and star indicating whether
+this section is saved to your favorites or not. This star can be toggled to change the state of the section from a favorite to a non-favorite selection and vice versa.
+
+![](http://i1379.photobucket.com/albums/ah127/dohertsm/Screenshot58_zps2ab68905.png)
