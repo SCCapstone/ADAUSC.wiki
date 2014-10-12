@@ -43,7 +43,7 @@ BROWSE:
 
 Browse includes an Android action bar (features to be determined) for necessary general features. This screen will list sections of the ADA standards hierarchically. 
 * When the user taps on a section, the subsections will be listed below it.
-* When the user taps the search box, the keyboard will pop up and prompt the user to begin typing. As text is input, relevant sections and subsections will be shown. Tapping a section or subsection will take the user to the relevant page(s). 
+* When the user taps the search box, the keyboard will pop up and prompt the user to begin typing. After text is input and the user taps "search", relevant sections and subsections will be shown. Tapping a section or subsection will take the user to the relevant page(s). 
 
 CHAPTER 405.6 - RISE:
 
