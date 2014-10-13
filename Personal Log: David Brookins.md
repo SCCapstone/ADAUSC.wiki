@@ -13,3 +13,6 @@ Sent client the rough designs we worked on last Sunday for feedback and received
 ### October 5, 2014:
 Sent client the detailed designs we finished last Sunday for feedback, still waiting to hear back from her. Did some light reading on github functionality. Created and tweaked hello world app. Uploaded app to my phone and it runs smoothly. Set up github desktop program and synced to the hub, got the program Parker posted. 
 ***
+### October 12, 2014:
+Created a new design for the calculator based off notes from the meeting with Dr. Vidal. Uploaded it to the wiki for the milestone and wrote detailed description on functionality, linking, etc. Met with group. Still waiting to hear back from client on designs. 
+***
