@@ -17,3 +17,7 @@ Combined elements of our rough design drafts to create detailed design drafts us
 **October 5:**
 
 Reviewed basic github commands, tried to clone project and compile on our own devices. There were some issues with dependencies and compiling the project that we must sort out.
+
+**October 12:**
+
+Finalized design drafts. Discussed functional requirements such as required memory and libraries. Began planning architecture for the next milestone.
