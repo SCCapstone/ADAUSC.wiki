@@ -9,3 +9,6 @@ Met with Prof. Vidal on Sept. 24 to go over current progress on application and 
 
 ## Oct. 8, 2014
 Met with Prof. Vidal to discuss detailed designs and receive feedback and added a new Wiki to GutHub with all notes from meeting for easy access. I started reading about some essential GitHub functionality but, for now, am focusing on going through the ADA Standards document and figuring out how to organize all of it. I am also starting to get the hang of Eclipse again after not having used it for over a year.
+
+## Oct. 12, 2014
+Updated and uploaded more detailed design with explanation of functionality on Home and Favorites screens.
