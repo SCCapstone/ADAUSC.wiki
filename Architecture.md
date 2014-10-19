@@ -9,7 +9,7 @@ Separate classes for:
 
 Actions performed upon app start:
 * Splash screen
-* Automatic serialization of topics and section numbers for favorites; stored in memory and read into app upon start-up
+* Automatic de-serialization of topics and section numbers for favorites; stored in memory and read into app upon start-up
 
 Main screen:
 * Event handler to react accordingly to each button press (Home, About, Browse, etc.)
