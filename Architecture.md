@@ -1,3 +1,16 @@
 ## Oct. 19, 2014
 
-We have yet to develop code for app; this page will be updated with classes/libraries accordingly.
+- Will be updated accordingly as project progresses
+
+Separate classes for:
+* Home
+* Calculator function
+* 
+
+Actions performed upon app start:
+* Splash screen
+* Automatic serialization of topics and section numbers for favorites; stored in memory and read into app upon start-up
+
+Main screen:
+* Event handler to react accordingly to each button press (Home, About, Browse, etc.)
+* 
