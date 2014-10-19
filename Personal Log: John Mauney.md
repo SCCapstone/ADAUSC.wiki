@@ -23,4 +23,5 @@ Reviewed basic github commands, tried to clone project and compile on our own de
 Finalized design drafts. Discussed functional requirements such as required memory and libraries. Began planning architecture for the next milestone.
 
 **October 19:**
+
 Began planning classes and activities that will be present in the app. Initial descriptions of required data structures and libraries.
