@@ -6,6 +6,7 @@ TODO for next meeting:
 
 1. Source Control milestone. 2 more people.
 2. Architecture Milestone: Model class, Views/Activity: name them.
+3. Start programming.
 
 ### Oct 6
 
