@@ -1,3 +1,12 @@
+### Oct 20
+
+By December demo: android app, deployed, that shows at least part of the Document, at least one calculator.
+
+TODO for next meeting:
+
+1. Source Control milestone. 2 more people.
+2. Architecture Milestone: Model class, Views/Activity: name them.
+
 ### Oct 6
 
 Worked on Android installing, and development. 
