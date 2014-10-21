@@ -16,3 +16,6 @@ Sent client the detailed designs we finished last Sunday for feedback, still wai
 ### October 12, 2014:
 Created a new design for the calculator based off notes from the meeting with Dr. Vidal. Uploaded it to the wiki for the milestone and wrote detailed description on functionality, linking, etc. Met with group. Still waiting to hear back from client on designs. 
 ***
+### October 19, 2014:
+Met with group on architecture of the app. Read more information on android app development. Meeting with Vidal tomorrow. Otherwise, nothing.
+***
