@@ -25,3 +25,7 @@ Finalized design drafts. Discussed functional requirements such as required memo
 **October 19:**
 
 Began planning classes and activities that will be present in the app. Initial descriptions of required data structures and libraries.
+
+**October 26:**
+
+Continued working on pushing and pulling with git, read more about WebView.
