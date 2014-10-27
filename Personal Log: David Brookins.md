@@ -19,3 +19,6 @@ Created a new design for the calculator based off notes from the meeting with Dr
 ### October 19, 2014:
 Met with group on architecture of the app. Read more information on android app development. Meeting with Vidal tomorrow. Otherwise, nothing.
 ***
+### October 27, 2014:
+No meeting (due to Fall Break). Began work on the calculator section of the app.
+***
