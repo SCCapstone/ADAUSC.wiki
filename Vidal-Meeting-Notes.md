@@ -5,6 +5,9 @@ Source control milestone done. Basic app setup and running.
 
 Do split work among members. 
 
+TODO for next meeting:
+
+1. Keep coding.
 
 ### Oct 20
 
