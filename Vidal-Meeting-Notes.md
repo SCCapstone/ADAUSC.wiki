@@ -1,3 +1,11 @@
+### Nov 3
+
+
+Source control milestone done. Basic app setup and running.
+
+Do split work among members. 
+
+
 ### Oct 20
 
 By December demo: android app, deployed, that shows at least part of the Document, at least one calculator.
