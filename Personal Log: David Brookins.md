@@ -22,3 +22,6 @@ Met with group on architecture of the app. Read more information on android app 
 ### October 27, 2014:
 No meeting (due to Fall Break). Began work on the calculator section of the app.
 ***
+### November 3, 2014:
+Met with group. Met with Dr. Vidal. Did the pull/commit requirement. Built the most up-to-date version of the app on my PC and my phone. Further worked out plans for calculator. 
+***
