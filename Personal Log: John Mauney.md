@@ -29,3 +29,11 @@ Began planning classes and activities that will be present in the app. Initial d
 **October 26:**
 
 Continued working on pushing and pulling with git, read more about WebView.
+
+**November 2:**
+
+Pulled and compiled latest revisions from git on Windows desktop and Linux laptop.
+
+**November 9:**
+
+Making final role decisions. My efforts will be mainly focused on the Browse activity.
