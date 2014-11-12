@@ -27,4 +27,4 @@ Did not do much these few weeks because of exams and extra workload but did work
 
 ## Nov. 17, 2014
 (in progress)
-Created Issue on GitHub for About/Contact links on Home page to outline features and layout and make sure that everything is done appropriately.
+Created Issue on GitHub for About/Contact links on Home page to outline features and layout and make sure that everything is done appropriately. Closed Issue on GitHub regarding Activity Log.
