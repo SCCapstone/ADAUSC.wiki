@@ -8,7 +8,23 @@ Today we all discussed what questions and information we would like to present t
 Met with Prof. Vidal on Sept. 24 to go over current progress on application and research, education on how Github works, and feedback on rough designs for app. Read more of ADA Standards and tried to figure out how to organize it by chapter/topic in app for simple viewing.
 
 ## Oct. 8, 2014
-Met with Prof. Vidal to discuss detailed designs and receive feedback and added a new Wiki to GutHub with all notes from meeting for easy access. I started reading about some essential GitHub functionality but, for now, am focusing on going through the ADA Standards document and figuring out how to organize all of it. I am also starting to get the hang of Eclipse again after not having used it for over a year.
+Met with Prof. Vidal to discuss detailed designs and receive feedback and added a new Wiki to GitHub with all notes from meeting for easy access. I started reading about some essential GitHub functionality but, for now, am focusing on going through the ADA Standards document and figuring out how to organize all of it. I am also starting to get the hang of Eclipse again after not having used it for over a year.
 
 ## Oct. 12, 2014
 Updated and uploaded more detailed design with explanation of functionality on Home and Favorites screens.
+
+## Oct. 20. 2014
+Met to discuss basic architectural components and structure. Met with Vidal about Milestone and received feedback regarding current progress. Otherwise, nothing.
+
+## Oct. 27, 2014
+Did not meet because of Fall Break and no need to discuss milestone. Learned more about our replacement for Eclipse, Android Studio, and built most current version of app in simulator since I do not have a phone to run the app on.
+
+## Nov. 3, 2014
+Fulfilled Pull/Commit requirement on GitHub for milestone by making sure that repo contains some code and contribution from all members of group. Met with Vidal to ensure that this was completed correctly and decided on next few steps for app. Will begin to create issues on GitHub for required work and progress tracking.
+
+## Nov. 10, 2014
+Did not do much these few weeks because of exams and extra workload but did work more with Android Studio to get to know it and its options better. Will work on completing "About" and "Contact" links on Home page of app.
+
+## Nov. 17, 2014
+(in progress)
+Created Issue on GitHub for About/Contact links on Home page to outline features and layout and make sure that everything is done appropriately.
