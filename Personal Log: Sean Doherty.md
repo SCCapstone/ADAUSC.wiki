@@ -10,3 +10,20 @@ Met with the client at the scheduled time and discussed key ideas revolving the 
 
 Week of Sept 28:
 At our group meeting, we discussed our near future steps in the project. Also, we collaberated to create our detailed design and posted the designs to the wiki.
+
+Week of Oct 5:
+Read up on basics of github as well as installed windows clients to my workstations. Synced project to a local repo.
+
+Week of Oct 12:
+Tweaks to detailed designs. Discussed basics about performance and storage for our project at a very abstract level.
+
+Week of Oct 19:
+Met with group to set up basic architecture and flow of our program. Messed with android development more.
+
+Week of Oct 26:
+Created layouts for main pages. Created initial idea for some class and view models.
+
+Week of Nov 3:
+Messing with current state of app to come up with good ideas for storage and serialization. Current version is starting to look like more than just a hello world.
+
+Week of Nov 10:
