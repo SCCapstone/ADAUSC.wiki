@@ -1,3 +1,7 @@
+### Nov 17
+
+Not much progress. 
+
 ### Nov 3
 
 
