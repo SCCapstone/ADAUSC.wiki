@@ -37,3 +37,11 @@ Pulled and compiled latest revisions from git on Windows desktop and Linux lapto
 **November 9:**
 
 Making final role decisions. My efforts will be mainly focused on the Browse activity.
+
+**November 16:**
+
+Working on populating a list and adding search functionality to Browse activity.
+
+**November 23:**
+
+Added functional ExpandableListView and textbox for Search to Browse Activity.
