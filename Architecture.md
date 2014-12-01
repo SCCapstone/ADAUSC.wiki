@@ -14,3 +14,6 @@ Actions performed upon app start:
 Main screen:
 * Event handler to react accordingly to each button press (Home, About, Browse, etc.)
 * 
+
+## Dec. 1 Update
+![uml diagram](http://i1379.photobucket.com/albums/ah127/dohertsm/ADAUSC-NewPage_zpsb573e1f9.png)
