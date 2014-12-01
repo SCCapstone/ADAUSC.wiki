@@ -28,3 +28,12 @@ Met with group. Met with Dr. Vidal. Did the pull/commit requirement. Built the m
 ### November 10, 2014:
 Little done this week due to exams in all classes. Once final exam finished (Wednesday) more work will be completed.
 ***
+### November 17, 2014:
+Worked on adding buttons to the calculator main page. Worked on general functionality of the calculator. Met with group.
+***
+### November 24, 2014:
+Finished button layout for calculator main page. Waiting on testing. Created new page for the parking spot calculator. 
+***
+### December 1, 2014:
+Met with group. Finished parking spot calculator and tested it. Added checks to ensure proper input. Now have a fully functional calculator for the demo next Saturday. Got in touch with the client and updated her on our progress. Planning to demo the app for her after the first of the year. Vidal meeting, planned demo of app for him. 
+***
