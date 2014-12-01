@@ -26,5 +26,7 @@ Fulfilled Pull/Commit requirement on GitHub for milestone by making sure that re
 Did not do much these few weeks because of exams and extra workload but did work more with Android Studio to get to know it and its options better. Will work on completing "About" and "Contact" links on Home page of app.
 
 ## Nov. 17, 2014
-(in progress)
 Created Issue on GitHub for About/Contact links on Home page to outline features and layout and make sure that everything is done appropriately. Closed Issue on GitHub regarding Activity Log.
+
+## Nov. 30, 2014
+Added About button to Home screen along with its activity and destination screen with all of the appropriate information; corrected formatting of About and Contact buttons on Home screen. Meeting with Dr. Vidal tomorrow to go over progress and receive feedback on demonstration of app.
