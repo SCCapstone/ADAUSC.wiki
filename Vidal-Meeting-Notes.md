@@ -1,3 +1,7 @@
+### Dec 1
+
+Demo looks good. Pretty much ready for final demo. Add titles and images, if possible.
+
 ### Nov 17
 
 Not much progress. 
