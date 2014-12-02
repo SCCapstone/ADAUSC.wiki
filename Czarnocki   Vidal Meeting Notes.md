@@ -16,8 +16,8 @@ Feedback on detailed designs:
 
 Feedback on demo; TODO for demo on Dec. 6:
 * Open 2010 Document in browser from Home button
-* Finish adding information to Contact
-* Remove "XXX" in breadcrumbs
+* ~~Finish adding information to Contact~~
+* ~~Remove "XXX" in breadcrumbs~~
 * Color is NOT a big deal
 * Too many instructions/words on calculator screens
 * Add titles to sections
