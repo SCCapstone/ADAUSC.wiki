@@ -11,3 +11,14 @@ Feedback on detailed designs:
 * Favorites - slide-to-delete; ability to re-sort favorites buy holding down button with finger; remove "Browse Document" button
 
 * ~ all screens after Home - no title bar at top of screen, action bar instead; include back buttons; use diagrams instead of/along with text wherever possible
+
+## Dec. 2, 2014
+
+Feedback on demo; TODO for demo on Dec. 6:
+* Open 2010 Document in browser from Home button
+* Finish adding information to Contact
+* Remove "XXX" in breadcrumbs
+* Color is NOT a big deal
+* Too many instructions/words on calculator screens
+* Add titles to sections
+* Add images to at least a few sections (pinch/zoom if possible)
