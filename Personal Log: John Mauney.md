@@ -45,3 +45,7 @@ Working on populating a list and adding search functionality to Browse activity.
 **November 23:**
 
 Added functional ExpandableListView and textbox for Search to Browse Activity.
+
+**November 30**
+
+Edited some files to improve project compatibility between users. Preparing for prototype demo on Saturday 12/6.
