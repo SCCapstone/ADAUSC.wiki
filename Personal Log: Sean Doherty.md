@@ -27,3 +27,13 @@ Week of Nov 3:
 Messing with current state of app to come up with good ideas for storage and serialization. Current version is starting to look like more than just a hello world.
 
 Week of Nov 10:
+More coding. Lots of data binding set up within app.
+
+Week of Nov 17:
+More coding to app. New versions of serialized data being used.
+
+Week of Nov 24:
+Created metadata and all prototype data is in app.
+
+Week of Dec 1:
+More coding. Prepared demo for Dr. Vidal as well as class presentation.
