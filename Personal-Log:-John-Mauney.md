@@ -49,3 +49,7 @@ Added functional ExpandableListView and textbox for Search to Browse Activity.
 **November 30**
 
 Edited some files to improve project compatibility between users. Preparing for prototype demo on Saturday 12/6.
+
+**January 21**
+
+Discussing methods and software we will use for testing. Preparing for first meeting of the semester.
