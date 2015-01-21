@@ -37,3 +37,6 @@ Finished button layout for calculator main page. Waiting on testing. Created new
 ### December 1, 2014:
 Met with group. Finished parking spot calculator and tested it. Added checks to ensure proper input. Now have a fully functional calculator for the demo next Saturday. Got in touch with the client and updated her on our progress. Planning to demo the app for her after the first of the year. Vidal meeting, planned demo of app for him. 
 ***
+### January 21, 2015:
+Discussed testing with group. Met with Vidal for bi-weekly meeting. Reaching out to client to arrange a meeting to demo the app. Will be working on calculator over next week and weekend. 
+***
