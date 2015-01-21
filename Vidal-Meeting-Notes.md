@@ -1,3 +1,10 @@
+### Jan 21
+
+For next meeting:
+* Demo
+* Add new issues for beta.
+* Pick unit testing framework.
+
 ### Dec 1
 
 Demo looks good. Pretty much ready for final demo. Add titles and images, if possible.
