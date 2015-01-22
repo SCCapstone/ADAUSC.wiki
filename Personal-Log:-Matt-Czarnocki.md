@@ -30,3 +30,6 @@ Created Issue on GitHub for About/Contact links on Home page to outline features
 
 ## Nov. 30, 2014
 Added About button to Home screen along with its activity and destination screen with all of the appropriate information; corrected formatting of About and Contact buttons on Home screen. Meeting with Dr. Vidal tomorrow to go over progress and receive feedback on demonstration of app.
+
+## Jan. 22, 2015
+Made no changes over Winter break but did think a good bit about how to add AbleSC donation option to app without compromising our or AbleSC's security. Plan to look into in-app billing implementation to keep it safe and efficient.
