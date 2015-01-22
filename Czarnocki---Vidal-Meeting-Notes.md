@@ -22,3 +22,10 @@ Feedback on demo; TODO for demo on Dec. 6:
 * Too many instructions/words on calculator screens
 * Add titles to sections
 * Add images to at least a few sections (pinch/zoom if possible)
+
+## Jan. 22, 2015
+
+* Look into Unit Testing plug-ins/protocols; unit testing is required, behavioral is not
+* Have a test ready for the next meeting in two weeks
+* ##First Beta is due before March 2!
+* In-App Billing for donations to AbleSC?
