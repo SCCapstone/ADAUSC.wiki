@@ -40,3 +40,6 @@ Met with group. Finished parking spot calculator and tested it. Added checks to 
 ### January 21, 2015:
 Discussed testing with group. Met with Vidal for bi-weekly meeting. Reaching out to client to arrange a meeting to demo the app. Will be working on calculator over next week and weekend. 
 ***
+### January 28, 2015:
+Arranged a meeting with the client to demo the app. That date is Feb 6th at 5pm. Worked on the calculator and now the keyboard will drop whenever the Calculate button is pressed. Also, the instructions at the bottom of the screen will appear and disappear with subsequent presses of the button. Planning to clean up the code then use it as a basis for the other calculator functions.
+***
