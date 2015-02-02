@@ -53,3 +53,11 @@ Edited some files to improve project compatibility between users. Preparing for 
 **January 21**
 
 Discussing methods and software we will use for testing. Preparing for first meeting of the semester.
+
+**January 28**
+
+Assessed version compatibility issues between gradle and android studio after laptop required reformatting.
+
+**February 4**
+
+Decided on testing framework and added more issues to github.
