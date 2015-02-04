@@ -1,3 +1,17 @@
+### Feb 4
+
+Add Navigation Drawer?
+
+Good progress.
+
+For next meeting:
+
+* Publish apk, show to client
+* Show image(s) in app, [#19](../issues/19)
+* other calculators
+* Meeting with client, ask about donate button, do in-app purchase. 
+
+
 ### Jan 21
 
 For next meeting:
