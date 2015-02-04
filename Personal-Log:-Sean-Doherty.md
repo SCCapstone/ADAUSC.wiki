@@ -37,3 +37,9 @@ Created metadata and all prototype data is in app.
 
 Week of Dec 1:
 More coding. Prepared demo for Dr. Vidal as well as class presentation.
+
+Week of Jan 21:
+Discussed agenda for the new semester and what the main features are that still need implementation.
+
+Week of Jan 28:
+Preparing for meeting with client, beginning the restructuring of our serialized data to include a fuller document and to include pictures/diagrams that are relevant from the document.
