@@ -4,12 +4,18 @@ Add Navigation Drawer?
 
 Good progress.
 
+Test have been added. ApplicationTest extended. Make sure you read the [android testing docs](https://developer.android.com/tools/testing/index.html). The [Activity testing tutorial](https://developer.android.com/tools/testing/activity_test.html) shows you how to run a UI test. You should test:
+
+1. Navigation: make sure the major pages (Activities) can be seen (don't crash when loaded).
+2. Calculator: try each calculator with a few known values.
+
 For next meeting:
 
 * Publish apk, show to client
 * Show image(s) in app, [#19](../issues/19)
 * other calculators
 * Meeting with client, ask about donate button, do in-app purchase. 
+
 
 
 ### Jan 21
