@@ -61,3 +61,7 @@ Assessed version compatibility issues between gradle and android studio after la
 **February 4**
 
 Decided on testing framework and added more issues to github.
+
+**February 11**
+
+Met with AbleSC reps to discuss current and future features. Added link to apk on GitHub home page.
