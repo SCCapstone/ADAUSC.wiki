@@ -33,3 +33,9 @@ Added About button to Home screen along with its activity and destination screen
 
 ## Jan. 22, 2015
 Made no changes over Winter break but did think a good bit about how to add AbleSC donation option to app without compromising our or AbleSC's security. Plan to look into in-app billing implementation to keep it safe and efficient.
+
+## Feb. 5, 2015
+No progress, other than getting ready to meet with AbleSC, our client, client tomorrow by preparing questions and any ideas that I want to run by them.
+
+## Feb. 12, 2015
+Met with client, AbleSC, on Friday, February 6 to demo app with most recent progress and receive feedback on what we have so far (all notes are in Wiki). Looked into color palettes to match colors as closely as possible to theme on web site while maintaining legibility and appeal. Other than that, no programming progress from my end.
