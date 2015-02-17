@@ -43,3 +43,9 @@ Discussed testing with group. Met with Vidal for bi-weekly meeting. Reaching out
 ### January 28, 2015:
 Arranged a meeting with the client to demo the app. That date is Feb 6th at 5pm. Worked on the calculator and now the keyboard will drop whenever the Calculate button is pressed. Also, the instructions at the bottom of the screen will appear and disappear with subsequent presses of the button. Planning to clean up the code then use it as a basis for the other calculator functions.
 ***
+### February 4th, 2015: 
+More work on the calculator section. Prepping to meet with client.
+***
+### February 11th, 2015:
+Met with client and two other Able SC employees. Demoed the app for them, got feedback on multiple aspects of the app. Started working on changes and other aspects they suggested. Continuing to tweak calculators. 
+***
