@@ -43,3 +43,9 @@ Discussed agenda for the new semester and what the main features are that still 
 
 Week of Jan 28:
 Preparing for meeting with client, beginning the restructuring of our serialized data to include a fuller document and to include pictures/diagrams that are relevant from the document.
+
+Week of Feb 4:
+Wrote external program to download all relevant diagrams from official ADA Standards document. Stored locally in assets subdirectory within app.
+
+Week of Feb 11:
+Met with Able SC administration, discussed the present state of app and future plans. Added external applications to directory within git repo.
