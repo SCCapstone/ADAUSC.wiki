@@ -8,7 +8,7 @@ Only first calculator works.
 
 For final: search button, maybe a "read mode" that shows the text in a scrollable form.
 
-for next meeting: 
+for next meeting, beta functionality:
 
 * Show image(s) in app, [#19](../issues/19)
 * calculators
