@@ -1,3 +1,18 @@
+### Feb 18
+
+App is published. Met with client. Client approves.
+
+See [paypal payments](https://developer.paypal.com/docs/classic/mobile/ht_mpl-itemPayment-Android/)
+
+Only first calculator works.
+
+For final: search button, maybe a "read mode" that shows the text in a scrollable form.
+
+for next meeting: 
+
+* Show image(s) in app, [#19](../issues/19)
+* calculators
+
 ### Feb 4
 
 Add Navigation Drawer?
