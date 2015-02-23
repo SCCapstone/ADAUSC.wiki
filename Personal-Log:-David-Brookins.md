@@ -49,3 +49,6 @@ More work on the calculator section. Prepping to meet with client.
 ### February 11th, 2015:
 Met with client and two other Able SC employees. Demoed the app for them, got feedback on multiple aspects of the app. Started working on changes and other aspects they suggested. Continuing to tweak calculators. 
 ***
+### February 22nd, 2015:
+Was sick from 2/15 - 2/21 and wasn't able to get any work done. Missed meeting with Vidal on 2/18 due to illness. Will continue to work on Calculator (and hopefully finish it) this week. 
+***
