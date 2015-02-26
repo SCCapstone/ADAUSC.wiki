@@ -65,3 +65,11 @@ Decided on testing framework and added more issues to github.
 **February 11**
 
 Met with AbleSC reps to discuss current and future features. Added back buttons to action bar. Added link to apk on GitHub home page.
+
+**February 18**
+
+Further planning and deciding on possible redesigns. Preparing for beta release.
+
+**February 25**
+
+Distributed coding tasks for beta release.
