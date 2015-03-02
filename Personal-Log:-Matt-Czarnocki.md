@@ -39,3 +39,6 @@ No progress, other than getting ready to meet with AbleSC, our client, client to
 
 ## Feb. 12, 2015
 Met with client, AbleSC, on Friday, February 6 to demo app with most recent progress and receive feedback on what we have so far (all notes are in Wiki). Looked into color palettes to match colors as closely as possible to theme on web site while maintaining legibility and appeal. Other than that, no programming progress from my end.
+
+## March 2, 2015
+Finalized many changes for beta presentation on Wednesday including: colors, names still presented as ADA USC instead of ADA Access, changed "Calculator" button to "Quick Reference", fixed color issue on About screen, tested all menus for flow and operation, made sure that Favorites remain stored after removing app from running processes, added donation option by clicking on logo on home screen.
