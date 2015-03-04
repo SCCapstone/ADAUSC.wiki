@@ -73,3 +73,7 @@ Further planning and deciding on possible redesigns. Preparing for beta release.
 **February 25**
 
 Distributed coding tasks for beta release.
+
+**March 4**
+
+Created basic web page advertising the app function and a download link. Formatting and polishing (Color, text, etc.)
