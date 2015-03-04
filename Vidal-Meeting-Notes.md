@@ -4,7 +4,7 @@ Beta functionality is achieved.
 
 for RC1:
 
-* work on Design and Usability, 
+* work on Design and Usability, read [Google's Design guidelines](https://developer.android.com/design/index.html) for inspiration
 * photos must be readable, pinch-n-zoom
 * tabs instead of buttons (quick reference)
 * Search, build and index, (maybe with AutoCompleteTextView)
