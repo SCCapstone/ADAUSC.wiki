@@ -1,3 +1,14 @@
+### March 4
+
+Beta functionality is achieved.
+
+for RC1:
+
+* work on Design and Usability, 
+* photos must be readable, pinch-n-zoom
+* tabs instead of buttons (quick reference)
+* Search, build and index, (maybe with AutoCompleteTextView)
+
 ### Feb 18
 
 App is published. Met with client. Client approves.
