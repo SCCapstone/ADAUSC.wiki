@@ -49,3 +49,9 @@ Wrote external program to download all relevant diagrams from official ADA Stand
 
 Week of Feb 11:
 Met with Able SC administration, discussed the present state of app and future plans. Added external applications to directory within git repo.
+
+Week of Feb 18:
+Preparing for beta release. External program written to download/store all .gif diagrams from the html version of the ADA Accessible Design standards. Added all external programs to repo. 
+
+Week of Feb 25:
+Preparing for beta release. Linker text file written to point each .gif diagram to its corresponding section. Favorites further implemented.
