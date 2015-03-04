@@ -1,6 +1,6 @@
 ### March 4
 
-Beta functionality is achieved.
+Beta functionality has been achieved.
 
 for RC1:
 
