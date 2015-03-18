@@ -52,3 +52,12 @@ Met with client and two other Able SC employees. Demoed the app for them, got fe
 ### February 22nd, 2015:
 Was sick from 2/15 - 2/21 and wasn't able to get any work done. Missed meeting with Vidal on 2/18 due to illness. Will continue to work on Calculator (and hopefully finish it) this week. 
 ***
+### March 1st, 2015:
+Continued work. Calculator is now the Quick Reference section due to only one section needing a calculator. Will have all sections done for beta.
+***
+### March 8th, 2015:
+Finished all sections. Information is there, will work on presentation and layout. Reached out to client with several questions about the content of the ADA standards, no reply yet.
+***
+### March 15th, 2015:
+Spring Break.
+***
