@@ -55,3 +55,9 @@ Preparing for beta release. External program written to download/store all .gif 
 
 Week of Feb 25:
 Preparing for beta release. Linker text file written to point each .gif diagram to its corresponding section. Favorites further implemented.
+
+Week of March 4:
+Spring Break. 
+
+Week of March 11:
+Discussing restructuring of app start up: stay as is or parse html doc on start up, form section instances and build keyword index simultaneously for search implementation OR just form a static index metadata file outside of the program and add to assets for read in on start up. Options being weighed.
