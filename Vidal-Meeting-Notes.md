@@ -1,3 +1,11 @@
+### March 18
+
+Can see images. Contact page is there.
+
+* photos must be readable, pinch-n-zoom
+* Favorites needs titles
+* Search, build and index, (maybe with AutoCompleteTextView)
+
 ### March 4
 
 Beta functionality has been achieved.
