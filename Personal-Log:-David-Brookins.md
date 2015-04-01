@@ -61,3 +61,9 @@ Finished all sections. Information is there, will work on presentation and layou
 ### March 15th, 2015:
 Spring Break.
 ***
+### March 22nd, 2015:
+Met with Matt. Discussed changes to the QR section. Looked through code and brainstormed a method to present the section in a way similar to what was suggested by Dr. Vidal. Worked on two sections as tests and got feedback from the group.
+***
+### March 30th, 2015:
+Finished work on all sections of the QR section. Design is completely different now. All text contained in strings.xml. Did some proof reading and bug testing before pushing the update. Quick Reference ready for RC1. 
+***
