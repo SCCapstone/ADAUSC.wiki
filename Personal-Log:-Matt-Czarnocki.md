@@ -42,3 +42,6 @@ Met with client, AbleSC, on Friday, February 6 to demo app with most recent prog
 
 ## March 2, 2015
 Finalized many changes for beta presentation on Wednesday including: colors, names still presented as ADA USC instead of ADA Access, changed "Calculator" button to "Quick Reference", fixed color issue on About screen, tested all menus for flow and operation, made sure that Favorites remain stored after removing app from running processes, added donation option by clicking on logo on home screen. Closed many issues that were not updated or just not needed any more.
+
+## March 31, 2015
+Low activity over the last few weeks because of Spring Break and because of exams. Met with David to go over how to restructure layout of Quick Reference screen to make it flow better with tabs instead of new-screen buttons, completed Contact screen with better layout, screen divisions, new e-mail address, and link to AbleSC's Web site along with a short description. Sharing app with another group soon, so I am sure that I will post their feedback here. Other than that, issues for testing have been handled.
