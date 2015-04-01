@@ -77,3 +77,11 @@ Distributed coding tasks for beta release.
 **March 4**
 
 Created basic web page advertising the app function and a download link. Formatting and polishing (Color, text, etc.)
+
+**March 25**
+
+Made diagrams appear larger.
+
+**April 1**
+
+Updated website and apk for testing group.
