@@ -67,3 +67,6 @@ Met with Matt. Discussed changes to the QR section. Looked through code and brai
 ### March 30th, 2015:
 Finished work on all sections of the QR section. Design is completely different now. All text contained in strings.xml. Did some proof reading and bug testing before pushing the update. Quick Reference ready for RC1. Still no reply from client. 
 ***
+### April 7th, 2015:
+Group we are supposed to test app for is using iOS, and only one of our group has an apple product. So, we're waiting for an opportunity to meet up and test it together. Will address bugs suggested by other group about our app.
+***
