@@ -61,3 +61,12 @@ Spring Break.
 
 Week of March 11:
 Discussing restructuring of app start up: stay as is or parse html doc on start up, form section instances and build keyword index simultaneously for search implementation OR just form a static index metadata file outside of the program and add to assets for read in on start up. Options being weighed.
+
+Week of March 18:
+Zoom for picture diagrams.
+
+Week of March 25:
+Favorites bugs fixed. Section ordering for favorites.
+
+Week of April 1:
+Begin implementing search feature. Building index of <section, wordlist> pairs.
