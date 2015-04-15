@@ -1,3 +1,13 @@
+### April 15
+
+Previous issues covered.
+
+For final demo:
+
+* search
+* website and video
+
+
 ### March 18
 
 Can see images. Contact page is there.
