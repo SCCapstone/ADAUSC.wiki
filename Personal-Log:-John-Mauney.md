@@ -85,3 +85,7 @@ Made diagrams appear larger.
 **April 1**
 
 Updated website and apk for testing group.
+
+**April 15**
+
+Testing Discovery Day app. Working on updating webpage.
