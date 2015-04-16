@@ -45,3 +45,7 @@ Finalized many changes for beta presentation on Wednesday including: colors, nam
 
 ## March 31, 2015
 Low activity over the last few weeks because of Spring Break and because of exams. Met with David to go over how to restructure layout of Quick Reference screen to make it flow better with tabs instead of new-screen buttons, completed Contact screen with better layout, screen divisions, new e-mail address, and link to AbleSC's Web site along with a short description. Sharing app with another group soon, so I am sure that I will post their feedback here. Other than that, issues for testing have been handled.
+
+## April 16, 2015
+The biggest things done in the last few weeks involved general fine-tuning for our next demo with Dr. Vidal and testing another group's app. We were assigned Discovery Day for testing and since I am the only one with an iOS device in my group, I was the main contact between the other group and ours. We met to test, took notes on anything that we noticed, and I posted everything on the other group's Issues.
+Over the next few weeks we will finish up the search function, possibly a print function, and double-check other small things regarding usability.
