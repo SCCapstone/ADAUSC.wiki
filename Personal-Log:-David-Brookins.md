@@ -70,3 +70,9 @@ Finished work on all sections of the QR section. Design is completely different 
 ### April 7th, 2015:
 Group we are supposed to test app for is using iOS, and only one of our group has an apple product. So, we're waiting for an opportunity to meet up and test it together. Will address bugs suggested by other group about our app.
 ***
+### April 15th, 2015:
+Met with group to review other group's app. Discovered and documented multiple bugs. Cleaned up code a little. Final meeting with Vidal. Small things to do before final presentation. 
+***
+### April 22nd, 2015:
+Did more minor adjustments to code. Will finish cleaning it up and documenting everything. Will be ready by presentation day.
+***
