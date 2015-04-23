@@ -89,3 +89,7 @@ Updated website and apk for testing group.
 **April 15**
 
 Testing Discovery Day app. Working on updating webpage.
+
+**April 22**
+
+Update website and video.
