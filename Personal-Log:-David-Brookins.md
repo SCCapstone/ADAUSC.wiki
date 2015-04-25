@@ -76,3 +76,6 @@ Met with group to review other group's app. Discovered and documented multiple b
 ### April 22nd, 2015:
 Did more minor adjustments to code. Will finish cleaning it up and documenting everything. Will be ready by presentation day.
 ***
+### April 25th, 2015:
+Finalized QR section code including notation. Removed the older style pages and xml files. Got in touch with our client, Mrs. Tissot, and linked her to the webpage so that she could see the video and the screenshots. Good feedback.
+***
